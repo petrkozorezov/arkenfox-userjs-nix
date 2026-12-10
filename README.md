@@ -1,6 +1,6 @@
 # arkenfox/user.js nix
 
-This is the daily auto updated nix version of [arkenfox/user.js](https://github.com/arkenfox/user.js/).
+This is the auto updated nix version of [arkenfox/user.js](https://github.com/arkenfox/user.js/).
 
 ## Usage with Home-manager
 
